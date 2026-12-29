@@ -1,0 +1,17 @@
+name: My First Workflow
+
+on: workflow_dispatch
+
+jobs:
+  First-job:
+    runs-on: windows-latest
+
+    steps:
+      - name: Hello GitHub Actions
+        run: echo "Hello GitHub Actions"
+
+      - name: Second Step
+        run: echo "Hello"
+    
+    
+    
